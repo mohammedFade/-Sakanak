@@ -1,0 +1,48 @@
+@media (max-width: 900px) {
+  .nav a:not(.nav-primary) { display:none; }
+  .hero { min-height:580px; }
+  .hero-content { width:100%; }
+  .hero h1 { font-size:42px; }
+  .search-panel { grid-template-columns:repeat(2,1fr); }
+  .property-grid { grid-template-columns:repeat(2,1fr); }
+  .type-grid { grid-template-columns:repeat(3,1fr); }
+  .results-layout, .detail-layout, .dashboard-layout { grid-template-columns:1fr; }
+  .filters { position:static; }
+  .detail-card { position:static; }
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .gallery { height:420px; }
+}
+
+@media (max-width: 600px) {
+  .container { width:min(100% - 20px,1180px); }
+  .header-inner { height:68px; }
+  .brand-text { font-size:14px; }
+  .nav-primary { font-size:13px; padding-inline:10px; }
+  .hero { min-height:620px; align-items:flex-end; padding:40px 0 28px; }
+  .hero h1 { font-size:34px; }
+  .hero p { font-size:16px; }
+  .search-panel { grid-template-columns:1fr; }
+  .search-panel .btn { width:100%; }
+  .section { padding:48px 0; }
+  .section-header h2 { font-size:26px; }
+  .property-grid { grid-template-columns:1fr; }
+  .property-media { height:230px; }
+  .type-grid { grid-template-columns:repeat(2,1fr); }
+  .steps { grid-template-columns:1fr; }
+  .cta { align-items:flex-start; flex-direction:column; padding:28px; }
+  .footer-grid { grid-template-columns:1fr; }
+  .gallery { height:auto; grid-template-columns:1fr; }
+  .gallery-side { grid-template-columns:repeat(2,1fr); }
+  .form-grid { grid-template-columns:1fr; }
+  .full { grid-column:1; }
+  .dashboard-layout { gap:14px; }
+  .sidebar { display:flex; overflow:auto; }
+  .sidebar a, .sidebar button { width:auto; white-space:nowrap; }
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .results-toolbar { align-items:flex-start; flex-direction:column; gap:10px; }
+  .wizard-heading h1 { font-size:30px; }
+  .wizard-progress { grid-template-columns:1fr; }
+  .upload-grid { grid-template-columns:1fr; }
+  .image-preview { grid-template-columns:repeat(2,1fr); }
+  .demo-login-actions { grid-template-columns:1fr; }
+}

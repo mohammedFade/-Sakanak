@@ -1,0 +1,14 @@
+{
+  "name": "سكنك | SAKANAK",
+  "short_name": "سكنك",
+  "description": "اكتشف أفضل أماكن السكن المفروش في السودان",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F8F5",
+  "theme_color": "#17283E",
+  "icons": [
+    { "src": "/assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
